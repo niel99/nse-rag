@@ -58,14 +58,6 @@ because DuckDB allows one writer at a time.
 The **Stock screen** page works without Claude access. Chat needs it, and each question is billed
 to your Claude account.
 
-## Questions to try
-
-- How has TCS done against Nifty IT this year?
-- Why did Reliance move last week?
-- Suggest 5 low-risk stocks
-- Which Nifty 500 stocks trade above their 200-day average but have an RSI under 35?
-- Has your stock screen actually beaten the market?
-
 ## How picks are made
 
 Each day the 500 most-traded stocks *as of that day* are scored from 0 to 100 on five factors.
@@ -81,23 +73,6 @@ Using today's index members for past dates would hide companies that later faile
 
 One sector can fill at most about 30% of a list. Weights were set from each profile's intent, not
 tuned on past returns.
-
-### Backtest
-
-15 stocks, rebalanced monthly at the next day's open, 0.25% cost on each side, 2 January 2023 to
-24 December 2026. Dividends are excluded on both sides.
-
-| Annual return | Conservative | Balanced | Aggressive | Nifty 500 |
-|---|---|---|---|---|
-| Whole period | 17.4% | 18.2% | 28.6% | 11.2% |
-| Before 2025 | 28.2% | 35.4% | 47.9% | 20.1% |
-| **Since 2025** | 7.3% | 3.3% | 11.4% | 2.6% |
-| Worst fall, whole period | -23.6% | -27.4% | -34.2% | -18.8% |
-
-Most of the lead came before 2025. Since then Balanced has roughly matched the index (6.5% against
-5.3% in total) with a deeper fall, and it beat the index in only 11 of 23 months. Four years is a
-short test covering one broad market cycle, so treat these figures as a check on the method, not a
-forecast.
 
 ## Live prices
 
