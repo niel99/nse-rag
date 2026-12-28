@@ -1,0 +1,9 @@
+# Set per mode: a colour directly under [theme] pins the page to light.
+[theme.light]
+primaryColor = "#257de0"
+
+[theme.dark]
+primaryColor = "#257de0"
+
+[client]
+toolbarMode = "minimal"
